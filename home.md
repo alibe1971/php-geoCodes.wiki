@@ -4,5 +4,5 @@ test geocode
 
 
 Test link
-- [IT](DOCS/1_0_0/it/front)
-- [EN](DOCS/1_0_0/en/front)
+- [IT](https://github.com/alibe1971/php-geoCodes/wiki/DOCS/1_0_0/it/front)
+- [EN](https://github.com/alibe1971/php-geoCodes/wiki/DOCS/1_0_0/en/front)
